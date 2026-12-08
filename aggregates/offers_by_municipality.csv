@@ -1,0 +1,225 @@
+state_code,municipality_code,municipality,offers,homes
+01,01001,Aguascalientes,3274,17528
+01,01005,Jesús María,948,3813
+01,01006,Pabellón de Arteaga,98,437
+01,01007,Rincón de Romos,48,320
+01,01011,San Francisco de los Romo,380,1740
+01,,Other municipalities,17,24
+02,02001,Ensenada,210,909
+02,02002,Mexicali,1621,11298
+02,02004,Tijuana,1600,16390
+02,02005,Playas de Rosarito,81,717
+03,03001,Comondú,44,57
+03,03003,La Paz,1206,6610
+03,03008,Los Cabos,448,3825
+03,,Other municipalities,15,19
+04,04002,Campeche,167,412
+04,,Other municipalities,17,175
+05,05002,Acuña,102,382
+05,05004,Arteaga,257,1149
+05,05009,Francisco I. Madero,67,563
+05,05017,Matamoros,88,722
+05,05018,Monclova,57,106
+05,05025,Piedras Negras,123,312
+05,05027,Ramos Arizpe,241,2186
+05,05028,Sabinas,42,91
+05,05030,Saltillo,1284,7111
+05,05033,San Pedro,31,274
+05,05035,Torreón,1771,11831
+05,,Other municipalities,70,211
+06,06002,Colima,303,1315
+06,06004,Coquimatlán,52,369
+06,06005,Cuauhtémoc,47,179
+06,06007,Manzanillo,466,3184
+06,06009,Tecomán,252,1423
+06,06010,Villa de Álvarez,1566,5842
+06,,Other municipalities,12,73
+07,07012,Berriozábal,248,1743
+07,07019,Comitán de Domínguez,107,821
+07,07027,Chiapa de Corzo,106,1101
+07,07065,Palenque,43,462
+07,07089,Tapachula,315,1666
+07,07097,Tonalá,33,304
+07,07101,Tuxtla Gutiérrez,396,2656
+07,07108,Villaflores,69,424
+07,,Other municipalities,50,588
+08,08004,Aquiles Serdán,99,668
+08,08017,Cuauhtémoc,373,2205
+08,08019,Chihuahua,2301,17829
+08,08021,Delicias,310,1031
+08,08032,Hidalgo del Parral,141,1046
+08,08037,Juárez,1733,15672
+08,08050,Nuevo Casas Grandes,26,141
+08,,Other municipalities,31,71
+09,09002,Azcapotzalco,1120,5042
+09,09003,Coyoacán,98,768
+09,09005,Gustavo A. Madero,601,2161
+09,09006,Iztacalco,1424,5186
+09,09007,Iztapalapa,285,1307
+09,09010,Álvaro Obregón,153,676
+09,09014,Benito Juárez,218,589
+09,09015,Cuauhtémoc,1306,5868
+09,09016,Miguel Hidalgo,270,1449
+09,09017,Venustiano Carranza,545,2569
+09,,Other municipalities,14,222
+10,10005,Durango,1713,9030
+10,10007,Gómez Palacio,611,2472
+10,10012,Lerdo,218,1351
+10,,Other municipalities,12,71
+11,11003,San Miguel de Allende,160,978
+11,11005,Apaseo el Grande,1090,9289
+11,11007,Celaya,1602,7548
+11,11011,Cortazar,105,503
+11,11014,Dolores Hidalgo Cuna de la Independencia Nacional,169,1362
+11,11015,Guanajuato,340,3264
+11,11017,Irapuato,812,6348
+11,11020,León,2731,24153
+11,11021,Moroleón,68,248
+11,11023,Pénjamo,49,199
+11,11025,Purísima del Rincón,55,238
+11,11027,Salamanca,496,4897
+11,11028,Salvatierra,148,1350
+11,11030,San Felipe,204,893
+11,11031,San Francisco del Rincón,95,459
+11,11032,San José Iturbide,37,391
+11,11033,San Luis de la Paz,242,1907
+11,11035,Santa Cruz de Juventino Rosas,26,458
+11,11037,Silao de la Victoria,316,1332
+11,11041,Uriangato,85,555
+11,11042,Valle de Santiago,46,783
+11,11044,Villagrán,105,1345
+11,,Other municipalities,10,40
+12,12001,Acapulco de Juárez,619,5402
+12,12029,Chilpancingo de los Bravo,212,787
+12,12035,Iguala de la Independencia,264,1297
+12,,Other municipalities,43,380
+13,13013,Atotonilco de Tula,1096,10256
+13,13048,Pachuca de Soto,738,5138
+13,13051,Mineral de la Reforma,1220,15555
+13,13056,Santiago Tulantepec de Lugo Guerrero,26,183
+13,13061,Tepeapulco,32,122
+13,13066,Villa de Tezontepec,35,92
+13,13069,Tizayuca,3318,29775
+13,13075,Tolcayuca,153,2482
+13,13077,Tulancingo de Bravo,84,218
+13,13082,Zapotlán de Juárez,77,516
+13,13083,Zempoala,998,9089
+13,,Other municipalities,55,161
+14,14013,Atotonilco el Alto,78,240
+14,14015,Autlán de Navarro,77,302
+14,14018,La Barca,84,396
+14,14023,Zapotlán el Grande,444,3138
+14,14039,Guadalajara,568,2936
+14,14044,Ixtlahuacán de los Membrillos,73,331
+14,14051,Juanacatlán,101,481
+14,14053,Lagos de Moreno,230,1225
+14,14063,Ocotlán,64,304
+14,14067,Puerto Vallarta,449,3730
+14,14070,El Salto,1218,7207
+14,14083,Tala,111,1171
+14,14093,Tepatitlán de Morelos,26,120
+14,14097,Tlajomulco de Zúñiga,2113,22599
+14,14098,San Pedro Tlaquepaque,1162,7649
+14,14101,Tonalá,1665,8611
+14,14120,Zapopan,2909,23076
+14,14121,Zapotiltic,72,421
+14,,Other municipalities,91,596
+15,15002,Acolman,83,387
+15,15005,Almoloya de Juárez,69,885
+15,15018,Calimaya,39,673
+15,15020,Coacalco de Berriozábal,389,1828
+15,15024,Cuautitlán,306,2873
+15,15025,Chalco,1291,9697
+15,15033,Ecatepec de Morelos,246,2137
+15,15035,Huehuetoca,662,9643
+15,15037,Huixquilucan,144,466
+15,15039,Ixtapaluca,56,268
+15,15045,Jilotepec,47,123
+15,15051,Lerma,208,1878
+15,15054,Metepec,27,486
+15,15059,Nextlalpan,434,6936
+15,15060,Nicolás Romero,196,1408
+15,15067,Otzolotepec,422,2827
+15,15070,La Paz,26,133
+15,15073,San Antonio la Isla,66,270
+15,15081,Tecámac,4134,32739
+15,15087,Temoaya,209,1524
+15,15099,Texcoco,71,440
+15,15101,Tianguistenco,190,2415
+15,15104,Tlalnepantla de Baz,36,862
+15,15106,Toluca,551,6439
+15,15109,Tultitlán,43,172
+15,15118,Zinacantepec,244,2740
+15,15120,Zumpango,2555,20814
+15,15125,Tonanitla,76,764
+15,,Other municipalities,79,783
+16,16006,Apatzingán,68,225
+16,16034,Hidalgo,49,268
+16,16045,Jiquilpan,48,92
+16,16052,Lázaro Cárdenas,154,1702
+16,16053,Morelia,2440,15103
+16,16066,Pátzcuaro,38,72
+16,16069,La Piedad,257,963
+16,16076,Sahuayo,28,83
+16,16088,Tarímbaro,292,1834
+16,16102,Uruapan,77,242
+16,16108,Zamora,570,3211
+16,,Other municipalities,43,198
+17,17004,Ayala,257,2006
+17,17007,Cuernavaca,166,480
+17,17008,Emiliano Zapata,590,3186
+17,17011,Jiutepec,139,585
+17,17012,Jojutla,231,1429
+17,17018,Temixco,208,1980
+17,17024,Tlaltizapán de Zapata,26,107
+17,17028,Xochitepec,440,2952
+17,17029,Yautepec,211,1024
+17,17030,Yecapixtla,116,421
+17,,Other municipalities,56,361
+18,18008,Xalisco,232,747
+18,18017,Tepic,578,3325
+18,18020,Bahía de Banderas,705,9945
+18,,Other municipalities,10,34
+19,19006,Apodaca,1222,8033
+19,19009,Cadereyta Jiménez,83,544
+19,19010,El Carmen,247,3361
+19,19012,Ciénega de Flores,359,3209
+19,19018,García,2433,26926
+19,19021,General Escobedo,750,10181
+19,19025,General Zuazua,126,1206
+19,19026,Guadalupe,415,2681
+19,19031,Juárez,2093,16597
+19,19038,Montemorelos,157,363
+19,19039,Monterrey,46,543
+19,19041,Pesquería,343,2883
+19,19045,Salinas Victoria,935,6109
+19,19046,San Nicolás de los Garza,39,217
+19,19048,Santa Catarina,295,2045
+19,,Other municipalities,33,242
+20,20067,Oaxaca de Juárez,51,231
+20,20184,San Juan Bautista Tuxtepec,33,226
+20,20385,Santa Cruz Xoxocotlán,329,1719
+20,20399,Santa María Atzompa,66,533
+20,20413,Santa María Huatulco,162,750
+20,20515,Santo Domingo Tehuantepec,52,272
+20,20551,Tlacolula de Matamoros,107,1710
+20,,Other municipalities,49,135
+21,21015,Amozoc,201,767
+21,21019,Atlixco,357,1295
+21,21034,Coronango,943,6193
+21,21041,Cuautlancingo,927,8356
+21,21074,Huejotzingo,793,10345
+21,21085,Izúcar de Matamoros,31,81
+21,21090,Juan C. Bonilla,152,824
+21,21106,Ocoyucan,113,477
+21,21114,Puebla,1132,11989
+21,21128,San José Chiapa,30,340
+21,21132,San Martín Texmelucan,429,1376
+21,21156,Tehuacán,417,2158
+21,21174,Teziutlán,169,527
+21,21175,Tianguismanalco,58,240
+21,,Other municipalities,81,503
+22,22006,Corregidora,1227,6524
+22,22011,El Marqués,821,10656
+31,31013,Conkal,66,416
+31,31041,Kanasín,34,158

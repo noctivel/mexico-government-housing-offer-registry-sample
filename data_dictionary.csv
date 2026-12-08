@@ -1,0 +1,25 @@
+column,data_type,description,non_null_pct_full_file
+id,string,"Row identifier of this copy, made by Noctivel. It is not the source's listing number, cannot be turned back into a web address and differs from the identifier of the same row in any other copy or in the full dataset.",100
+property_type,string,"Casa or Departamento, read from the words of the offer's prototype name. Empty when the name does not say.",1.4
+price_amount,integer,"Price of the offer as published, in whole pesos (rounded; one price per offer).",99.9
+price_currency,string,MXN. The source prints no currency; pesos are assumed.,99.9
+location_state,string,State normalized to the 32 federal entities (15 = 'Estado de México').,100
+location_state_code,string,"Two-digit INEGI code of the state, text with leading zero. Assigned from the state code the source attaches to the offer, which follows INEGI's numbering.",100
+location_municipality,string,"Municipality (or Mexico City borough): the official name for the INEGI code, from CONAPO's 2020 municipal list.",100
+location_municipality_code,string,Five-digit INEGI code: state code + municipality code.,100
+location_municipality_method,string,"How the municipality was assigned: 'source_name' (the source's municipality field), 'source_city_name' (the source gives a city name), 'source_address' (read from the source's address or text). Names are matched to CONAPO's 2020 municipal list ignoring accents, case and punctuation; rows by short or long form: 0; by the alias table in the README of the full dataset: 0; by normalized spelling: 5.",100
+location_city,string,City or locality named in the offer's address.,99.8
+location_neighborhood,string,"Colonia or development name as the source gives it, not normalized. Where the source's field also held address text or a remark that is not part of the name, that part was removed or the value left empty (flag_neighborhood_trimmed). For damaged characters see flag_neighborhood_text_repaired and flag_neighborhood_text_damaged.",99.9
+location_postal_code,string,"Five-digit postal code, as published. For Mexico City, a leading zero the source had lost is restored.",100
+area_prototype_m2,float,Square metres written in the name of the housing prototype (the source does not say whether built or private area).,2.2
+construction_progress_pct,float,"Construction progress the source reports, 0 to 100.",100
+units_in_offer,integer,Number of homes the offer covers.,100
+collected_at,datetime,"When Noctivel's software saved the record (local time, Mexico).",100
+flag_no_price,integer,1 when there is no price.,100
+flag_price_low,integer,"1 when the price is under MXN 50,000.",100
+flag_price_high,integer,1 when the price is over MXN 20 million.,100
+flag_state_unresolved,integer,1 when the row has no state after normalization.,100
+flag_neighborhood_trimmed,integer,"1 when location_neighborhood was cut or emptied because the source's field held address text, a remark that is not part of the name, or a value shaped like a person's name.",100
+flag_neighborhood_text_repaired,integer,"1 when location_neighborhood had a '¡' or an 'Õ' inside a word, from a wrong character table at the source, restored to 'Á' or 'Í'.",100
+flag_neighborhood_text_damaged,integer,"1 when location_neighborhood still has characters damaged at the source (for example '?' in place of an accented letter or ñ, sometimes with the following letters lost) that cannot be restored without guessing. The value is delivered as the source has it.",100
+flag_repeated_content,integer,"1 when an earlier row shows the same municipality, neighborhood, postal code, price, surface, progress and number of homes. Offers of different housing fronts can coincide. No row is deleted.",100
